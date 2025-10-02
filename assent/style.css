@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 5px;
+}
+
+p {
+  color: #444;
+  margin-bottom: 20px;
+}
+
+#tablero {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  grid-gap: 15px;
+  justify-content: center;
+}
+
+.boton {
+  width: 120px;
+  height: 120px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  background-color: gray;
+  transition: background-color 0.3s, transform 0.2s, opacity 0.3s;
+}
+
+.boton:hover {
+  transform: scale(1.05);
+}
+
+.boton.oculto {
+  opacity: 0;
+  pointer-events: none;
+}
